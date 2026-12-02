@@ -39,7 +39,7 @@ export const testimonials: Testimonial[] = [
     name: "Elena R.",
     rating: 4,
     text: "Really like the Orthopedic Dog Bed overall. Memory foam core: excellent. One star off only because it took a little getting used to.",
-    location: "Midtown Atlanta, GA",
+    location: "Austin, TX",
     product: "Orthopedic Dog Bed",
   },
   {
