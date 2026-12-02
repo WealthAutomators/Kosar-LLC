@@ -31,7 +31,7 @@ export default function AboutPage() {
               every department — electronics, home, beauty, style, workspace, family, and more.
             </p>
             <p className="mt-4">
-              Based in Atlanta, Georgia, we work with reliable suppliers to offer smart prices without
+              We work with reliable suppliers to offer smart prices without
               compromising on quality. Every product earns its place in our catalog, and our team is
               dedicated to making your experience smooth from browsing to checkout.
             </p>

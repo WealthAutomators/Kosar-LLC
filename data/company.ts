@@ -6,13 +6,6 @@ export const company = {
   description:
     "KOSAR brings together useful products, everyday essentials and unexpected discoveries without making shopping complicated.",
   email: "krosarllc@gmail.com",
-  address: {
-    street: "8375 Dunwoody Place 10799",
-    city: "Atlanta",
-    state: "GA",
-    zip: "30350",
-    country: "United States",
-  },
   social: {
     instagram: "https://instagram.com/kosarllc",
     facebook: "https://facebook.com/kosarllc",
