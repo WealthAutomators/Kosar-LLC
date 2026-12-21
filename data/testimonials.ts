@@ -63,7 +63,7 @@ export const testimonials: Testimonial[] = [
     name: "Tyler B.",
     rating: 5,
     text: "Five stars for the Leather Document Tray. Great build quality, and features like the non-slip base work exactly as promised.",
-    location: "Dunwoody, GA",
+    location: "Savannah, GA",
     product: "Leather Document Tray",
   },
 ];
